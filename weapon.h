@@ -20,8 +20,6 @@ void edit_weapon(Weapon *head);
 void find_weapon(Weapon *head);
 void free_list(Weapon **head);
 
-int read_int(const char *prompt, int allow_cancel);
-float read_float(const char *prompt, int allow_cancel);
-void read_string(const char *prompt, char *buf, int size, int allow_cancel);
+int read_string(const char *prompt, char *buf, int size);
 
 #endif
