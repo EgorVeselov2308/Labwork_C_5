@@ -8,7 +8,7 @@ typedef struct Weapon {
     int  velocity;
     int  magazine;
     float weight;
-    struct Weapon *next;
+    struct Weapon *next;  // указатель на следующий элемент списка
 } Weapon;
 
 void load_list(Weapon **head, const char *filename);
